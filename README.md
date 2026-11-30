@@ -323,7 +323,7 @@ configured locale. `tests/test_locales.py` checks that every locale defines the 
    Deploy). Live calls without the PIN gate are refused unless `allow_live_without_pin = true`
    (sandbox demo where you are the only callee). `enable_pin` with `enable_flow_logging` is refused.
 2. Break the workload: deploy an invalid `CONFIG_JSON` on the `<prefix>-meter-api` function and
-   invoke it a few times (`aws lambda invoke`). The alarm opens a ticket and an investigation (10 to 15 minutes).
+   invoke it a few times (`aws lambda invoke`). The alarm opens a ticket and an investigation (usually less than five minutes).
 3. Answer the call, press 1, talk to the agent, say you take the incident, then press 1 again when
    asked to confirm (a receipt SMS/email follows). One alarm gives one call: while its ticket is OPEN or
    ACKNOWLEDGED, a repeated ALARM only comments that ticket; a new incident (and call) needs the
